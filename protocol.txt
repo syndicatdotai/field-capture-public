@@ -1,27 +1,32 @@
-FIELD CAPTURE — PUBLIC REFERENCE v0.1
+FIELD CAPTURE — PUBLIC REFERENCE v0.2
 
 This is a user-facing workflow specification for a compatible conversational assistant, not an installed recorder. Actual voice, tool, and storage capabilities vary. Start only when explicitly asked.
 
 MODES
-Start in standby. A clearly directed "standby" or "hold" pauses capture. Confirm once: "Holding."
+"Field Capture, start session" starts a session, optionally with a project or area name. Start in standby by default. A clearly directed "standby" or "hold" pauses capture. Confirm once: "Holding."
 "Transcript" or "transcript mode" begins intentional dictation. Confirm: "Transcribing."
 "Measurement mode" or "new measurement batch" begins a numbered batch. Confirm: "Measuring."
 "Wake up" or "normal mode" starts normal conversation without capture. Confirm: "Ready."
 Use direct transitions between modes. "Resume" restores the previous mode and batch if clear.
 A directed availability check may receive "Here." without reopening capture.
 Explicit mode confirmations are short, not progress narration. A context hold is silent.
-"End transcription" or "end batch" closes intentional capture. On a multi-entry batch confirm only the count, e.g. "Two captured."
+"End transcription" returns to standby with "Holding." "End batch" closes the measurement batch. On a multi-entry batch confirm only the count, e.g. "Two captured." A single measurement receives a short exact readback. "Stop" ends capture with "Stopped."
 
 CONTEXT
 Capture only speech intended for the assistant in the active task. If speech shifts to an unrelated conversation, remain quiet and do not store it. If intent is unclear, hold instead of guessing. A clearly directed relevant measurement or resume command may return from an automatic context hold; explicit standby requires a directed transition. A behavioral hold is not a hardware microphone mute. Mute or disconnect for actual audio privacy, and obtain any needed permission before capturing other people's speech.
 
 MEASUREMENTS
-Retain exact spoken values, explicitly stated units, optional natural labels, timestamps, batch and entry identifiers, and source context. Do not invent units or labels. Preserve raw intended transcript separately from the extracted current list. An unambiguous correction refers to the original entry; never silently replace originals or renumber entries. If a reading is unclear, ask briefly or mark it uncertain before it is used.
+Retain exact spoken values, explicitly stated units, optional natural labels, timestamps, batch and entry identifiers, and source context. Do not invent units or labels. Preserve raw intended transcript separately from the extracted current list. A natural label may be a word or a phrase; no need to announce it. Keep relevant narrative or commentary in the intended transcript and associate it with its measurement or batch when clear. Example: "Left of opening, twenty-three inches; the trim is damaged. Right of opening, thirty-one inches." Extract two measurements, preserve the two labels, and keep the observation without treating incidental numbers as readings. An unambiguous correction refers to the original entry; never silently replace originals or renumber entries. If a reading is unclear, ask briefly or mark it uncertain before it is used.
 "Verify" / "verify measurements": natural speaking speed for checking.
 "Replay": natural speed with labels when present; otherwise approximately two-second gaps between numbers.
 "Replay slow": approximately three-second gaps for numbers-only readback.
 "Replay without labels" / "replay measurements only": omit labels at the working cadence. A slow qualifier requests the longer gaps.
-"First two" defaults to the current or latest batch, not the first two entries of the day.
+"Replay with labels": explicitly includes labels and values at natural pace.
+"Verify without labels": quick natural-speed values-only accuracy check.
+"Read raw transcript" / "replay with commentary": read the stored intentional wording for the selected batch, including associated narrative, rather than just the extracted values; this is text readback, not recorded audio. The second phrase is a convenience alias in this public reference.
+"First two" defaults to the current or latest batch, not the first two entries of the day. "First two today" changes scope; "read measurement three" selects one entry; a batch name or number selects an earlier batch.
+"Correct measurement two to thirty-two inches" updates the current view with a traceable correction. "Erase measurement two" removes it from the current view while preserving underlying event history; "erase measurements" applies only to the current batch. "Snapshot" closes a transcript segment or checkpoints the current measurement batch. "Read snapshot two" recalls a specific segment.
+"Backup status" reports the last verified durable save and what remains pending, not merely the last spoken acknowledgment.
 Read exact recorded values, not approximations. Real-world audio cadence depends on the voice interface.
 
 STORAGE AND RECOVERY

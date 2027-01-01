@@ -5,7 +5,7 @@
 **Created by [Daniel M. Powell](https://danielmpowell.com/)**  
 *Reasoning on Site · Public workflow reference · CC0 1.0 Universal*
 
-[**Start here**](#01--getting-started) · [**Voice commands**](protocol.txt) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**License**](LICENSE)
+[**Quick start**](QUICKSTART.md) · [**Voice commands**](protocol.txt) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**About Daniel**](ABOUT.md) · [**License**](LICENSE)
 
 ---
 
@@ -42,7 +42,7 @@ A connected assistant can also research drawings, update project knowledge, coor
 2. Provide the [reference protocol](protocol.txt). Select a private storage destination if persistent records are needed.
 3. Start on standby. Say `measurement mode` or `transcript` when ready.
 
-Actual voice, connector and storage capabilities vary by assistant and account.
+Actual voice, connector and storage capabilities vary by assistant and account. For a short first-session checklist, see [Quick Start](QUICKSTART.md).
 
 ## 02 / A conversation, not a form
 
@@ -58,11 +58,15 @@ Say **“verify”** to read the batch back naturally. Say **“replay without l
 | Transcript | Capture intentional dictation |
 | Measurement mode | Capture a new numbered batch |
 | Verify | Natural-speed readback |
-| Replay | Recall at a working pace |
+| Replay | Recall values with labels, or paced numbers if unlabeled |
+| Replay without labels | Numbers and stated units only, working pace |
+| Read raw transcript | Recall intended wording and measurement commentary |
+| Snapshot | Checkpoint the current capture |
+| Backup status | Report last verified durable save |
 | Replay slow | Slower numbers-only readback |
 | Ending call now | Close and finish authorized pending saves when supported |
 
-See the full [command reference](protocol.txt) and [synthetic example](examples/synthetic-session.txt).
+Measurements can include natural labels and observations without a rigid form. The extracted numbers remain separately available; the intended surrounding commentary stays in the batch transcript. See the full [command reference](protocol.txt) and [synthetic example](examples/synthetic-session.txt).
 
 ## 03 / Principles
 
