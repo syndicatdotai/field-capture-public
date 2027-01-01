@@ -5,7 +5,7 @@
 1. **Pair a Bluetooth headset.** Start a live voice call with ChatGPT Dot or another compatible assistant. Hands-free use is strongly recommended; pause when the task requires your full attention.
 2. **Load the instructions.** Give the assistant [protocol.txt](protocol.txt), or ask it to read the public reference. Say: "Use the Field Capture protocol for this session."
 3. **Choose storage.** For persistent recall, authorize your own private repository or another appropriate private/local store. Never use this public repo to store live data. Without a verified storage route, treat capture as session-only.
-4. **Try it.** Say "Field Capture, start session," then "measurement mode." Dictate a few measurements, end the batch, and say "verify."
+4. **Try it.** Say "Field Capture, start session," then use either "measurement mode" or "new measurement batch" (not both for the same batch). Dictate a few measurements, end the batch, and say "verify."
 
 ## A short example
 

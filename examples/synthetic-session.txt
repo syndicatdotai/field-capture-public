@@ -1,8 +1,8 @@
 SYNTHETIC EXAMPLE — fictional measurements and labels, not a real site
 
-User: Measurement mode.
+User: New measurement batch, opening A.
 Assistant: Measuring.
-User: New measurement batch, opening A. Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches. End batch.
+User: Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches. End batch.
 Assistant: Two captured.
 User: Verify.
 Assistant: Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches.
