@@ -5,7 +5,7 @@
 **Created by [Daniel M. Powell](https://danielmpowell.com/)**  
 *Reasoning on Site · Public workflow reference · CC0 1.0 Universal*
 
-[**Quick start**](QUICKSTART.md) · [**Voice commands**](docs/commands.md) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**About Daniel**](ABOUT.md) · [**License**](LICENSE)
+[**Quick start**](QUICKSTART.md) · [**Voice commands**](docs/commands.md) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**Calculations**](docs/calculations.md) · [**Crew messaging (experimental)**](docs/crew-messaging.md) · [**About Daniel**](ABOUT.md) · [**License**](LICENSE)
 
 ---
 
@@ -65,6 +65,8 @@ Say **“verify”** to read the batch back naturally. Say **“replay without l
 | [Snapshot](docs/commands.md#snapshot) | Checkpoint the current capture |
 | [Backup status](docs/commands.md#backup-status) | Report last verified durable save |
 | [Replay slow](docs/commands.md#replay-slow) | Slower numbers-only readback |
+| [Calculate](docs/calculations.md#commands) | Exact executable arithmetic; preserve original readings |
+| [Crew messaging](docs/crew-messaging.md#commands-experimental-manual-pull) | Experimental addressed messages, batch handoff and receipts |
 | [Ending call now](docs/commands.md#ending-call-now) | Close and finish authorized pending saves when supported |
 
 Measurements can include natural labels and observations without a rigid form. The extracted numbers remain separately available; the intended surrounding commentary stays in the batch transcript. Explore the [command guide](docs/commands.md) for a breakdown of why each command exists, how it works, and when to use it. The [assistant protocol](protocol.txt) contains the operational instructions; see also the [synthetic example](examples/synthetic-session.txt).
@@ -89,6 +91,10 @@ Field Capture can serve as the voice interface to an existing working environmen
 - Dictate and revise website copy, a project article, a marketing idea, or an email draft from the field; review before publishing or sending.
 
 The [advanced workflow guide](docs/advanced-workflows.md) explains the setup choices, sample voice requests, verification and links to official provider instructions. These capabilities depend on the assistant, account permissions and integrations you configure.
+
+### Calculations and crew messaging
+
+[Deterministic calculations](docs/calculations.md) use an available executable runtime for exact fractions, totals, clearance offsets and conversions. Original measurements remain separate from derived cut lists. [Experimental crew messaging](docs/crew-messaging.md) explores passing labeled measurements and commentary between assistants using a private shared job channel. A synthetic GitHub polling test succeeded; automatic live voice delivery has not been tested.
 
 ## 05 / Development status
 

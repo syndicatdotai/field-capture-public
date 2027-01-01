@@ -134,6 +134,22 @@ The protocol also asks the assistant to enter a silent context hold when speech 
 
 **Example:** After the last batch, say "ending call now" and disconnect. On the next call, ask "backup status" or "verify the last batch." An unexpected disconnect may leave some speech unavailable; never assume recovery succeeded.
 
+## Calculate / replay cut list
+
+**Say:** “Subtract three-sixteenths of an inch from each”, or “Replay cut list.”
+
+**Why:** Critical field arithmetic should be performed by an executable, verified calculation instead of mental estimates. The original measurements must survive the calculation.
+
+**What it does:** Use deterministic exact fractions, explicit units and a separate derived set. Never guess missing units or rounding. See [the calculation guide](calculations.md).
+
+## Crew messaging (experimental)
+
+**Say:** “Send this batch to Alex”, “Check messages”, “Read message one”, or “Acknowledge message one.”
+
+**Why:** A shared job channel could transfer a measurement batch between a measurer and a coworker without a separate phone call.
+
+**What it does:** Explicitly addressed, permission-checked manual send and retrieval, with separate write/receipt/acknowledgment states. The synthetic polling test succeeded; automatic voice delivery is not implemented. See [crew messaging](crew-messaging.md).
+
 ---
 
 ## Related commands

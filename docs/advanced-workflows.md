@@ -87,7 +87,11 @@ These tasks can be carried out with the same hands-free voice interface if the n
 
 Hands-free is not distraction-free. Pause or disconnect whenever a conversation would interfere with safe equipment use, communication with coworkers, hearing protection, driving, or situational awareness.
 
-## 07 / Assemble your own setup
+## 07 / Experimental crew messaging
+
+Two consenting users with separately authorized assistants may test an addressed shared-job inbox in a private storage channel. A synthetic GitHub polling transfer was verified; automatic voice delivery between active calls remains untested. See [crew messaging](crew-messaging.md) for commands and limits. For deterministic calculations and exact fraction examples, see [calculations](calculations.md).
+
+## 08 / Assemble your own setup
 
 Choose one reliable storage location, one approved sample job, and one optional integration first. Validate an end-to-end cycle: capture → verify → save → disconnect/reconnect → retrieve. Then test document questions and note updates. Add local or cloud tasks only when they improve a specific workflow. If the task or access is not available on the user's plan, workspace or device, use a manual file attachment or ordinary assistant conversation instead.
 
