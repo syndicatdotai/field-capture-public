@@ -3,7 +3,7 @@
 **Field Capture / Practical connections for construction**  
 *Daniel M. Powell · Reasoning on Site*
 
-The base [voice protocol](../protocol.txt) is intentionally small. A connected assistant can also coordinate existing files, notes, computers and independent tools. These are optional capabilities, not installed features of this repository. The examples use fictional projects; adapt them to your own approved environment.
+The base [voice protocol](../protocol.txt) is intentionally small: immediate field dictation, measurement capture, verification and recall. A Bluetooth headset and hands-free phone session are the recommended starting point. A connected assistant can also coordinate existing files, notes, computers and independent tools. These are optional capabilities, not installed features of this repository. The examples use fictional projects; adapt them to your own approved environment.
 
 ```text
                      FIELD CAPTURE
@@ -74,7 +74,20 @@ A generation tool, calculator, drawing application or project-management system 
 
 Example: capture and verify a railing's run, rise and landing measurements; distinguish overall dimensions from per-step values; explicitly select the intended calculation or supported drawing-generation workflow; preserve the version of the application and return a reviewable output. A calculation is best performed by deterministic code using exact fractions and explicit units, not improvised mental math. Save original inputs separately from derived dimensions. A drawing or cut list needs human review before fabrication.
 
-## 06 / Assemble your own setup
+## 06 / Continue your business work from the field
+
+Once the core dictation and memory workflow is reliable, extend the same voice session to other work that would normally wait until you are back at a desk. A builder, designer or business owner might prepare a website update, marketing copy, a client-facing project explanation, a podcast outline or an internal process change during a suitable pause in the day.
+
+- "Draft a short website paragraph about the project workflow we just discussed. Keep the client details out."
+- "Turn my dictated ideas into a marketing outline. Save it as a draft for me to review."
+- "Have Codex prepare a preview of the website change on a separate branch; don't publish it."
+- "Draft tomorrow's follow-up email from my verified project notes."
+
+These tasks can be carried out with the same hands-free voice interface if the necessary tools and permissions are available. They are not automatic modes or bundled website/marketing integrations. Use separate tasks and review boundaries for longer work; check the result before sending, publishing, or deploying it. Never expose client records or images without permission.
+
+Hands-free is not distraction-free. Pause or disconnect whenever a conversation would interfere with safe equipment use, communication with coworkers, hearing protection, driving, or situational awareness.
+
+## 07 / Assemble your own setup
 
 Choose one reliable storage location, one approved sample job, and one optional integration first. Validate an end-to-end cycle: capture → verify → save → disconnect/reconnect → retrieve. Then test document questions and note updates. Add local or cloud tasks only when they improve a specific workflow. If the task or access is not available on the user's plan, workspace or device, use a manual file attachment or ordinary assistant conversation instead.
 

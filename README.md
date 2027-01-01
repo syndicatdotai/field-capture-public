@@ -20,9 +20,19 @@
 
 ---
 
-Field Capture explores a simple idea: stay engaged with the work, not the screen. Speak measurements and notes through a Bluetooth headset, verify what was captured, and recall the information when it is needed.
+Field Capture explores a simple idea: **keep your hands free and your attention on the work, rather than constantly reaching for your phone.**
 
-The primary prototype uses **ChatGPT Dot in a live voice call on a phone paired with a Bluetooth headset**. Field Capture is a portable workflow reference, not an independent recording application or an official OpenAI product.
+A Bluetooth headset paired with a phone is strongly recommended. With a live voice connection, you can dictate measurements, capture site notes, preserve intended transcripts, and retrieve earlier information while your hands remain available for the job.
+
+The primary prototype uses **ChatGPT Dot in a live voice call on a phone paired with a Bluetooth headset**. It is a portable workflow reference, not an independent recording application or an official OpenAI product.
+
+### The core: a field dictation and memory module
+
+Capture what you observe now; verify that it is correct; store and recall it by batch, label, or project. The core is useful without connecting another construction application.
+
+### The extension: a voice interface for your business
+
+A connected assistant can also research drawings, update project knowledge, coordinate work on your computer, draft copy, prepare marketing material, and work on your website. You do not have to wait until you return to the office to start these tasks. They are optional extensions of the same hands-free operating model, not features installed by the basic protocol.
 
 ## 01 / Getting started
 
@@ -39,7 +49,7 @@ The primary prototype uses **ChatGPT Dot in a live voice call on a phone paired 
   OPTIONAL PRIVATE STORAGE
 ```
 
-1. Connect a headset and start a voice session with a compatible assistant.
+1. Pair a Bluetooth headset with your phone and start a voice session with a compatible assistant. Keep the phone out of your hands where practical; maintain situational awareness and pause the call when attention or hearing is needed for safety.
 2. Provide the [reference protocol](protocol.txt). Select a private storage destination if persistent records are needed.
 3. Start on standby. Say `measurement mode` or `transcript` when ready.
 
@@ -82,12 +92,13 @@ Field Capture can serve as the voice interface to an existing working environmen
 - Ask the assistant to work with files and approved tools on your connected office computer.
 - Delegate research, calculation, document comparison or software work to separate cloud tasks while you stay on site.
 - Connect independent construction applications rather than copy their code into the capture system.
+- Dictate and revise website copy, a project article, a marketing idea, or an email draft from the field; review before publishing or sending.
 
 The [advanced workflow guide](docs/advanced-workflows.md) explains the setup choices, sample voice requests, verification and links to official provider instructions. These capabilities depend on the assistant, account permissions and integrations you configure.
 
 ## 05 / Development status
 
-Early-stage reference developed through hands-free workflow experiments. Measurement capture, replay and recovery are the foundation. Calculation, drawing consultation, project memory and shared-job messaging are independent integration tracks; no turnkey deployment is provided.
+Early-stage reference developed through hands-free workflow experiments. Immediate field dictation, measurement capture, recall and recoverable memory are the foundation. Calculation, drawing consultation, permanent project notes, business administration and shared-job messaging are independent integration tracks; no turnkey deployment is provided.
 
 Review [architecture](docs/architecture.md) and [limitations](docs/limitations.md) before using the workflow with real projects. No live work records, private configuration, client drawings, audio, credentials or private repository history are in this repository.
 

@@ -1,6 +1,6 @@
 # Portable architecture
 
-The voice interface is the entry point: headset → phone → compatible live assistant. Field Capture is an interaction and data contract on top of that interface, rather than a new voice model or audio transport.
+The voice interface is the entry point: headset → phone → compatible live assistant. Field Capture is an interaction and data contract on top of that interface, rather than a new voice model or audio transport. Its core purpose is immediate hands-free field dictation and recoverable memory. Connected work tasks are optional extensions, including non-construction business work such as drafting website copy or preparing marketing material for review.
 
 - **Core:** intentional capture, mode and batch scope, labels, exact readings, corrections, recall and persistence receipts.
 - **Storage:** use an authorized local file, private repository, or private database. A small text event log can reconstruct derived measurement lists. The public documentation repository never acts as a live data store.
