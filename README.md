@@ -1,38 +1,100 @@
-# Field Capture
+# FIELD CAPTURE
 
-**Hands-free, conversational AI for construction.**
+```text
++------------------------------------------------------+
+|  R E A S O N I N G   O N   S I T E                   |
+|                                                      |
+|  FIELD CAPTURE                                       |
+|  REAL-TIME AI / CONSTRUCTION                          |
+|                                                      |
+|  SPEAK  >  CAPTURE  >  VERIFY  >  RECALL               |
++------------------------------------------------------+
+```
 
-Field Capture explores how a construction professional can keep working while using a voice assistant to capture measurements, dictate notes, recall earlier readings, and consult project information. The primary prototype has been tested using a Bluetooth headset connected to a phone running ChatGPT Dot in a live voice call.
+## Hands-free, conversational AI for the jobsite
 
-It is a workflow reference, not a standalone mobile app, a background recording service, or a fully deployed multi-user product.
+**Created by [Daniel M. Powell](https://danielmpowell.com/)**  
+*Reasoning on Site · Public workflow reference · CC0 1.0 Universal*
 
-## Getting started
+[**Start here**](#01--getting-started) · [**Voice commands**](protocol.txt) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**License**](LICENSE)
 
-1. Connect a Bluetooth headset to your phone and start a voice session with a compatible assistant.
-2. Provide the [reference protocol](protocol.txt) and select a private storage destination if you want persistent records. Actual connector access and permissions vary by assistant.
-3. Start in standby. Say `measurement mode` or `transcript` when ready to capture.
+---
 
-### Example
+Field Capture explores a simple idea: stay engaged with the work, not the screen. Speak measurements and notes through a Bluetooth headset, verify what was captured, and recall the information when it is needed.
 
-> New measurement batch. Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches. End batch.
+The primary prototype uses **ChatGPT Dot in a live voice call on a phone paired with a Bluetooth headset**. Field Capture is a portable workflow reference, not an independent recording application or an official OpenAI product.
 
-Assistant: “Two captured.”
+## 01 / Getting started
 
-Say “verify” to check both readings at a natural speaking pace, or “replay without labels” to hear the numbers at a working pace. See the [synthetic session](examples/synthetic-session.txt).
+```text
+  BLUETOOTH HEADSET
+          |
+          v
+  PHONE + LIVE VOICE ASSISTANT
+          |
+          v
+  INTENTIONAL CAPTURE / VERIFICATION
+          |
+          v
+  OPTIONAL PRIVATE STORAGE
+```
 
-## Design goals
+1. Connect a headset and start a voice session with a compatible assistant.
+2. Provide the [reference protocol](protocol.txt). Select a private storage destination if persistent records are needed.
+3. Start on standby. Say `measurement mode` or `transcript` when ready.
 
-- Minimal spoken feedback and clear mode switches.
-- Intentional capture, context-aware holds, labels, exact fractions, and reliable recall.
-- Private, recoverable records with explicit save status and corrections.
-- A portable core; project notes, calculations, drawings and collaboration are separate integrations.
+Actual voice, connector and storage capabilities vary by assistant and account.
 
-See [architecture](docs/architecture.md) and [limitations](docs/limitations.md).
+## 02 / A conversation, not a form
 
-## Status
+> **You:** New measurement batch. Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches. End batch.
+>
+> **Assistant:** Two captured.
 
-Early-stage reference, developed through hands-free workflow experiments. This repository contains newly written documentation and fictitious examples only. No live work records, client configurations, drawings, audio, credentials, or private repository history are included. Independent client setup and integration testing remain necessary.
+Say **“verify”** to read the batch back naturally. Say **“replay without labels”** for the numbers alone at a working pace.
 
-Field Capture is part of Daniel M. Powell's Reasoning on Site work. This is an independent project, not an official OpenAI product.
+| Command | Behavior |
+| :--- | :--- |
+| Standby / hold | Pause capture; remain quiet |
+| Transcript | Capture intentional dictation |
+| Measurement mode | Capture a new numbered batch |
+| Verify | Natural-speed readback |
+| Replay | Recall at a working pace |
+| Replay slow | Slower numbers-only readback |
+| Ending call now | Close and finish authorized pending saves when supported |
 
-Public reference; reuse and distribution licensing to be decided separately.
+See the full [command reference](protocol.txt) and [synthetic example](examples/synthetic-session.txt).
+
+## 03 / Principles
+
+- Keep spoken feedback short and allow direct mode changes.
+- Capture intended speech, not nearby unrelated conversations.
+- Preserve exact dimensions, units, labels and corrections.
+- Separate acknowledged readings from verified saves.
+- Keep the workflow portable; connect project knowledge and other tools as separate, versioned integrations.
+
+## 04 / Development status
+
+Early-stage reference developed through hands-free workflow experiments. Measurement capture, replay and recovery are the foundation. Calculation, drawing consultation, project memory and shared-job messaging are independent integration tracks; no turnkey deployment is provided.
+
+Review [architecture](docs/architecture.md) and [limitations](docs/limitations.md) before using the workflow with real projects. No live work records, private configuration, client drawings, audio, credentials or private repository history are in this repository.
+
+---
+
+## 05 / Use it. Adapt it. Share it.
+
+The original material published in this public repository is dedicated to the public domain under **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)**, to the extent permitted by law. Copy, modify, redistribute, or use it commercially without requesting permission or providing attribution.
+
+**Credit is appreciated, never required.** Suggested reference:
+
+> Field Capture — Daniel M. Powell, Reasoning on Site  
+> [danielmpowell.com](https://danielmpowell.com/)
+
+This dedication applies only to the original material in this public repository; it does not extend to private repositories, third-party services, trademarks or other rights. Do not imply endorsement. See the [full legal text](LICENSE).
+
+---
+
+```text
+FIELD CAPTURE / PUBLIC REFERENCE
+Daniel M. Powell  |  Reasoning on Site
+```
