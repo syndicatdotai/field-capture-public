@@ -21,4 +21,4 @@ Say **hold** to pause, **transcript** to dictate notes, or **wake up** to return
 
 Test with fictitious values before relying on the workflow in the field. If you want persistence, verify the save and recall it in a new call. Provider features and available tools vary.
 
-[Full command reference](protocol.txt) · [Advanced setup](docs/advanced-workflows.md) · [Back to Field Capture](README.md)
+[Command guide](docs/commands.md) · [Assistant protocol](protocol.txt) · [Advanced setup](docs/advanced-workflows.md) · [Back to Field Capture](README.md)

@@ -5,7 +5,7 @@
 **Created by [Daniel M. Powell](https://danielmpowell.com/)**  
 *Reasoning on Site · Public workflow reference · CC0 1.0 Universal*
 
-[**Quick start**](QUICKSTART.md) · [**Voice commands**](protocol.txt) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**About Daniel**](ABOUT.md) · [**License**](LICENSE)
+[**Quick start**](QUICKSTART.md) · [**Voice commands**](docs/commands.md) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**About Daniel**](ABOUT.md) · [**License**](LICENSE)
 
 ---
 
@@ -54,19 +54,20 @@ Say **“verify”** to read the batch back naturally. Say **“replay without l
 
 | Command | Behavior |
 | :--- | :--- |
-| Standby / hold | Pause capture; remain quiet |
-| Transcript | Capture intentional dictation |
-| Measurement mode | Capture a new numbered batch |
-| Verify | Natural-speed readback |
-| Replay | Recall values with labels, or paced numbers if unlabeled |
-| Replay without labels | Numbers and stated units only, working pace |
-| Read raw transcript | Recall intended wording and measurement commentary |
-| Snapshot | Checkpoint the current capture |
-| Backup status | Report last verified durable save |
-| Replay slow | Slower numbers-only readback |
-| Ending call now | Close and finish authorized pending saves when supported |
+| [Standby / hold](docs/commands.md#standby--hold) | Pause capture; remain quiet |
+| [Transcript](docs/commands.md#transcript) | Capture intentional dictation |
+| [Measurement mode](docs/commands.md#measurement-mode--new-batch) | Capture a new numbered batch |
+| [End batch](docs/commands.md#end-batch) | Close the group and confirm count |
+| [Verify](docs/commands.md#verify) | Natural-speed readback |
+| [Replay](docs/commands.md#replay) | Recall values with labels, or paced numbers if unlabeled |
+| [Replay without labels](docs/commands.md#replay-without-labels) | Numbers and stated units only, working pace |
+| [Read raw transcript](docs/commands.md#read-raw-transcript--replay-with-commentary) | Recall intended wording and measurement commentary |
+| [Snapshot](docs/commands.md#snapshot) | Checkpoint the current capture |
+| [Backup status](docs/commands.md#backup-status) | Report last verified durable save |
+| [Replay slow](docs/commands.md#replay-slow) | Slower numbers-only readback |
+| [Ending call now](docs/commands.md#ending-call-now) | Close and finish authorized pending saves when supported |
 
-Measurements can include natural labels and observations without a rigid form. The extracted numbers remain separately available; the intended surrounding commentary stays in the batch transcript. See the full [command reference](protocol.txt) and [synthetic example](examples/synthetic-session.txt).
+Measurements can include natural labels and observations without a rigid form. The extracted numbers remain separately available; the intended surrounding commentary stays in the batch transcript. Explore the [command guide](docs/commands.md) for a breakdown of why each command exists, how it works, and when to use it. The [assistant protocol](protocol.txt) contains the operational instructions; see also the [synthetic example](examples/synthetic-session.txt).
 
 ## 03 / Principles
 
