@@ -5,9 +5,9 @@
 |  R E A S O N I N G   O N   S I T E                   |
 |                                                      |
 |  FIELD CAPTURE                                       |
-|  REAL-TIME AI / CONSTRUCTION                          |
+|  REAL-TIME AI / CONSTRUCTION                         |
 |                                                      |
-|  SPEAK  >  CAPTURE  >  VERIFY  >  RECALL               |
+|  SPEAK  >  CAPTURE  >  VERIFY  >  RECALL             |
 +------------------------------------------------------+
 ```
 
