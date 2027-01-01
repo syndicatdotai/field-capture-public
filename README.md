@@ -16,7 +16,7 @@
 **Created by [Daniel M. Powell](https://danielmpowell.com/)**  
 *Reasoning on Site · Public workflow reference · CC0 1.0 Universal*
 
-[**Start here**](#01--getting-started) · [**Voice commands**](protocol.txt) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**License**](LICENSE)
+[**Start here**](#01--getting-started) · [**Voice commands**](protocol.txt) · [**Example**](examples/synthetic-session.txt) · [**Architecture**](docs/architecture.md) · [**Advanced workflows**](docs/advanced-workflows.md) · [**License**](LICENSE)
 
 ---
 
@@ -73,7 +73,19 @@ See the full [command reference](protocol.txt) and [synthetic example](examples/
 - Separate acknowledged readings from verified saves.
 - Keep the workflow portable; connect project knowledge and other tools as separate, versioned integrations.
 
-## 04 / Development status
+## 04 / Beyond measurement capture
+
+Field Capture can serve as the voice interface to an existing working environment. With the appropriate permissions and supported connections, you can:
+
+- Load a current drawing set from Dropbox or another document library, then ask questions with sheet and revision references.
+- Read and explicitly update your project notes, including an Obsidian vault or other private job records.
+- Ask the assistant to work with files and approved tools on your connected office computer.
+- Delegate research, calculation, document comparison or software work to separate cloud tasks while you stay on site.
+- Connect independent construction applications rather than copy their code into the capture system.
+
+The [advanced workflow guide](docs/advanced-workflows.md) explains the setup choices, sample voice requests, verification and links to official provider instructions. These capabilities depend on the assistant, account permissions and integrations you configure.
+
+## 05 / Development status
 
 Early-stage reference developed through hands-free workflow experiments. Measurement capture, replay and recovery are the foundation. Calculation, drawing consultation, project memory and shared-job messaging are independent integration tracks; no turnkey deployment is provided.
 
@@ -81,7 +93,7 @@ Review [architecture](docs/architecture.md) and [limitations](docs/limitations.m
 
 ---
 
-## 05 / Use it. Adapt it. Share it.
+## 06 / Use it. Adapt it. Share it.
 
 The original material published in this public repository is dedicated to the public domain under **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)**, to the extent permitted by law. Copy, modify, redistribute, or use it commercially without requesting permission or providing attribution.
 
