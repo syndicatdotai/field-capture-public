@@ -94,7 +94,7 @@ The [advanced workflow guide](docs/advanced-workflows.md) explains the setup cho
 
 Early-stage reference developed through hands-free workflow experiments. Immediate field dictation, measurement capture, recall and recoverable memory are the foundation. Calculation, drawing consultation, permanent project notes, business administration and shared-job messaging are independent integration tracks; no turnkey deployment is provided.
 
-Review [architecture](docs/architecture.md) and [limitations](docs/limitations.md) before using the workflow with real projects. No live work records, private configuration, client drawings, audio, credentials or private repository history are in this repository.
+Review [architecture](docs/architecture.md) and [limitations](docs/limitations.md), including dated field observations about interruption latency and service availability, before using the workflow with real projects. No live work records, private configuration, client drawings, audio, credentials or private repository history are in this repository.
 
 ---
 
