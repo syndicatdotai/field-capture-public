@@ -1,15 +1,4 @@
-# FIELD CAPTURE
-
-```text
-+------------------------------------------------------+
-|  R E A S O N I N G   O N   S I T E                   |
-|                                                      |
-|  FIELD CAPTURE                                       |
-|  REAL-TIME AI / CONSTRUCTION                         |
-|                                                      |
-|  SPEAK  >  CAPTURE  >  VERIFY  >  RECALL             |
-+------------------------------------------------------+
-```
+# Field Capture
 
 ## Hands-free, conversational AI for the jobsite
 
