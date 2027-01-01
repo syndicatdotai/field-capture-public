@@ -1,0 +1,17 @@
+SYNTHETIC EXAMPLE — fictional measurements and labels, not a real site
+
+User: Measurement mode.
+Assistant: Measuring.
+User: New measurement batch, opening A. Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches. End batch.
+Assistant: Two captured.
+User: Verify.
+Assistant: Left of opening, twenty-three and one quarter inches. Right of opening, thirty-one and seven eighths inches.
+User: Replay without labels.
+Assistant: Twenty-three and one quarter inches. [working pause] Thirty-one and seven eighths inches.
+
+Illustrative extracted record:
+batch | entry | label            | value  | unit
+B01   | E001  | left of opening  | 23 1/4 | in
+B01   | E002  | right of opening | 31 7/8 | in
+
+No save is implied by this example. Actual durable storage must be authorized and verified.

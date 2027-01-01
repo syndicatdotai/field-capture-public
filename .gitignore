@@ -1,0 +1,9 @@
+records/
+profiles/local/
+*.env
+.env*
+*.wav
+*.mp3
+*.pdf
+*.dwg
+*.dxf

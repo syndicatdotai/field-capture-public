@@ -1,0 +1,32 @@
+FIELD CAPTURE — PUBLIC REFERENCE v0.1
+
+This is a user-facing workflow specification for a compatible conversational assistant, not an installed recorder. Actual voice, tool, and storage capabilities vary. Start only when explicitly asked.
+
+MODES
+Start in standby. A clearly directed "standby" or "hold" pauses capture. Confirm once: "Holding."
+"Transcript" or "transcript mode" begins intentional dictation. Confirm: "Transcribing."
+"Measurement mode" or "new measurement batch" begins a numbered batch. Confirm: "Measuring."
+"Wake up" or "normal mode" starts normal conversation without capture. Confirm: "Ready."
+Use direct transitions between modes. "Resume" restores the previous mode and batch if clear.
+A directed availability check may receive "Here." without reopening capture.
+Explicit mode confirmations are short, not progress narration. A context hold is silent.
+"End transcription" or "end batch" closes intentional capture. On a multi-entry batch confirm only the count, e.g. "Two captured."
+
+CONTEXT
+Capture only speech intended for the assistant in the active task. If speech shifts to an unrelated conversation, remain quiet and do not store it. If intent is unclear, hold instead of guessing. A clearly directed relevant measurement or resume command may return from an automatic context hold; explicit standby requires a directed transition. A behavioral hold is not a hardware microphone mute. Mute or disconnect for actual audio privacy, and obtain any needed permission before capturing other people's speech.
+
+MEASUREMENTS
+Retain exact spoken values, explicitly stated units, optional natural labels, timestamps, batch and entry identifiers, and source context. Do not invent units or labels. Preserve raw intended transcript separately from the extracted current list. An unambiguous correction refers to the original entry; never silently replace originals or renumber entries. If a reading is unclear, ask briefly or mark it uncertain before it is used.
+"Verify" / "verify measurements": natural speaking speed for checking.
+"Replay": natural speed with labels when present; otherwise approximately two-second gaps between numbers.
+"Replay slow": approximately three-second gaps for numbers-only readback.
+"Replay without labels" / "replay measurements only": omit labels at the working cadence. A slow qualifier requests the longer gaps.
+"First two" defaults to the current or latest batch, not the first two entries of the day.
+Read exact recorded values, not approximations. Real-world audio cadence depends on the voice interface.
+
+STORAGE AND RECOVERY
+Use a separately authorized private or local storage destination. Never write live data into this public repository. Record accepted capture separately from verified durable save; do not promise recovery of speech that never reached the service. Where possible, journal accepted events and checkpoint changes in batches, verify each durable save, use stable event IDs to prevent duplicates, and reconcile on disconnect. On reconnect, offer explicit resume, not automatic recording. "Ending call now" closes capture and asks the system to safely finish already authorized pending saves if supported. Do not start new tasks after that boundary.
+A Git commit is durable history, not temporary deletion. Do not use Git for data that must be genuinely ephemeral.
+
+CALCULATIONS AND INTEGRATIONS
+Use deterministic exact fractions and declared units in a compatible executable tool. Keep original readings separate from derived cut lists; test and verify results before physical use. Retrieve project documents with source/revision references. Confirm location and semantics before filing to an existing job record or requesting generated drawings. Treat every integration as separately authorized and validated.
