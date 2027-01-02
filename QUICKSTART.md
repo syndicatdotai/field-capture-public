@@ -17,8 +17,8 @@
 - **Read raw transcript:** original wording, including the commentary.
 - **Backup status:** last verified durable save.
 
-Say **hold** to pause, **transcript** to dictate notes, or **wake up** to return to normal conversation. Say **ending call now** before disconnecting to close capture and finish supported, previously authorized pending saves.
+Say **hold** to pause capture and defer unsolicited spoken updates from ongoing work until resume, **transcript** to dictate notes, or **wake up** to return to normal conversation. Say **ending call now** before disconnecting to close capture and finish supported, previously authorized pending saves.
 
 Test with fictitious values before relying on the workflow in the field. If you want persistence, verify the save and recall it in a new call. Provider features and available tools vary.
 
-[Command guide](docs/commands.md) · [Assistant protocol](protocol.txt) · [Advanced setup](docs/advanced-workflows.md) · [Back to Field Capture](README.md)
+[Command guide](docs/commands.md) · [Assistant protocol](protocol.txt) · [Advanced setup](docs/advanced-workflows.md) · [Calculations](docs/calculations.md) · [Crew messaging (experimental)](docs/crew-messaging.md) · [Back to Field Capture](README.md)

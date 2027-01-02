@@ -15,7 +15,7 @@ A live assistant can remain connected for the duration of a jobsite task. The di
 
 **Why it exists:** A live call normally invites the assistant to respond when it hears speech. On a construction site you may turn to a coworker, speak to a supplier, or have an unrelated conversation. Without a clear boundary, the assistant could interpret those words as instructions, interrupt with answers in your ear, or mistake unrelated numbers for measurements.
 
-**What it does:** Keep the voice call connected, but pause capture and assistant responses to nearby speech. The current measurement batch remains available. No need to hang up, open the phone, or start another call.
+**What it does:** Keep the voice call connected, but pause capture and assistant responses to nearby speech. The current measurement batch remains available. If already authorized office or cloud work finishes during a hold, queue its spoken update until you resume or ask for status. No need to hang up, open the phone, or start another call. This behavior does not guarantee control of separate platform notifications.
 
 **Example:** Say "hold" before discussing an installation with a coworker. When ready, say "resume" to continue the previous batch or "transcript" to switch directly to dictation.
 

@@ -54,7 +54,7 @@ Say **“verify”** to read the batch back naturally. Say **“replay without l
 
 | Command | Behavior |
 | :--- | :--- |
-| [Standby / hold](docs/commands.md#standby--hold) | Pause capture; remain quiet |
+| [Standby / hold](docs/commands.md#standby--hold) | Pause capture and queue unsolicited spoken updates until resume |
 | [Transcript](docs/commands.md#transcript) | Capture intentional dictation |
 | [Measurement mode](docs/commands.md#measurement-mode--new-batch) | Capture a new numbered batch |
 | [End batch](docs/commands.md#end-batch) | Close the group and confirm count |
